@@ -4,4 +4,5 @@ Proyek TypeScript sederhana untuk latihan version control.
 
 Status proyek: latihan dasar Git.
 
-Diubah lewat source control.
+Latihan commit lewat panel
+
