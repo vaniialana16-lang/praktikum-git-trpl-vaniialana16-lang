@@ -6,3 +6,4 @@ Status proyek: latihan dasar Git.
 
 Latihan commit lewat panel
 
+Commit lewat panel Source Control
